@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "id": "fictional-notes",
+      "title": "Synthetic review exercise (not a historical reference)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A hypothetical example claim.",
+      "status": "needs_review",
+      "references": [
+        {
+          "source_id": "fictional-notes",
+          "locator": "example paragraph 1"
+        }
+      ]
+    }
+  ]
+}
